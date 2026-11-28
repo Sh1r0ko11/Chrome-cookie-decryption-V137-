@@ -2,7 +2,8 @@
 Decrypt Chrome v20 cookies with app-bound protection.
 Works with Chrome 127+ (flags 0x01, 0x02, 0x03) (newest + oldest versions)
 Made by: sh1r0ko11
-Usage: whatever you want, but please give credit if you use this code.
+Usage: whatever you want, but please give credit if you use this code
+AND THIS IS VERY WELL DOCUMENTED!
 License: MIT
 
 this script is intended for educational purposes only. Use at your own risk.
